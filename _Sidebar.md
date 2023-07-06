@@ -6,6 +6,7 @@
       <li><a href="https://github.com/sharetreats-team/chatbot-treats-webhook/wiki">USER-FLOW</a></li>
       <li><a href="https://github.com/sharetreats-team/chatbot-treats-webhook/wiki">System Flow</a></li>
       <li><a href="https://github.com/sharetreats-team/chatbot-treats-webhook/wiki">기능 명세서</a></li>
+      <li><a href="https://github.com/sharetreats-team/chatbot-treats-webhook/wiki">Table 명세서</a></li>
        </ul>
   </details>
 
