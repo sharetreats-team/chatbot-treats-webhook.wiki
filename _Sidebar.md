@@ -12,7 +12,7 @@
 
 
 <h1> 📆 회의록 </h1>
-  <details>
+
        프로젝트 회의
     <ul>
       <li><a href="https://github.com/sharetreats-team/chatbot-treats-webhook/wiki/2023.06.08-프로젝트-회의">2023.06.08 프로젝트 회의</a></li>
@@ -23,9 +23,8 @@
       <li><a href="https://github.com/sharetreats-team/chatbot-treats-webhook/wiki/2023.06.15-프로젝트-회의">2023.06.15 프로젝트 회의</a></li>
       <li><a href="https://github.com/sharetreats-team/chatbot-treats-webhook/wiki/2023.06.16-프로젝트-회의">2023.06.16 프로젝트 회의</a></li>
     </ul>
- </details>
 
- <details>
+
        스탠드업 미팅
     <ul>
       <li><a href="https://github.com/sharetreats-team/chatbot-treats-webhook/wiki/2023.06.19-스탠드업-미팅">2023.06.19 스탠드업 미팅</a></li>
@@ -44,7 +43,6 @@
       <li><a href="https://github.com/sharetreats-team/chatbot-treats-webhook/wiki/2023.07.06-스탠드업-미팅">2023.07.06 스탠드업 미팅</a></li>
       <li><a href="https://github.com/sharetreats-team/chatbot-treats-webhook/wiki/2023.07.07-스탠드업-미팅">2023.07.07 스탠드업 미팅</a></li>
     </ul>
-  </details>
 
 
 
