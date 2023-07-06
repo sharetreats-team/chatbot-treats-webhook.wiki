@@ -47,8 +47,7 @@
       <li><a href="https://github.com/sharetreats-team/chatbot-treats-webhook/wiki/2023.07.06-스탠드업-미팅">2023.07.06 스탠드업 미팅</a></li>
       <li><a href="https://github.com/sharetreats-team/chatbot-treats-webhook/wiki/2023.07.07-스탠드업-미팅">2023.07.07 스탠드업 미팅</a></li>
     </ul>
-
-
+ </details>
 
 <h1> 📚 백엔드 </h1>
        <ul>
