@@ -32,7 +32,6 @@
     </summary>
     <ul>
       <li><a href="https://github.com/sharetreats-team/chatbot-treats-webhook/wiki/2023.06.19-스탠드업-미팅">2023.06.19 스탠드업 미팅</a></li>
-      <li><a href="https://github.com/sharetreats-team/chatbot-treats-webhook/wiki/2023.06.20-스탠드업-미팅">2023.06.20 스탠드업 미팅</a></li>
       <li><a href="https://github.com/sharetreats-team/chatbot-treats-webhook/wiki/2023.06.21-스탠드업-미팅">2023.06.21 스탠드업 미팅</a></li>
       <li><a href="https://github.com/sharetreats-team/chatbot-treats-webhook/wiki/2023.06.22-스탠드업-미팅">2023.06.22 스탠드업 미팅</a></li>
       <li><a href="https://github.com/sharetreats-team/chatbot-treats-webhook/wiki/2023.06.23-스탠드업-미팅">2023.06.23 스탠드업 미팅</a></li>
