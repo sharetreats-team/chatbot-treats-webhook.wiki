@@ -51,7 +51,7 @@
 <h1> 📚 백엔드 </h1>
        <ul>
       <li><a href="https://github.com/sharetreats-team/chatbot-treats-webhook/wiki/문제-해결-1">문제 해결 1</a></li>
-      <li><a href="https://github.com/sharetreats-team/chatbot-treats-webhook/wiki">문제 해결 2</a></li>
-      <li><a href="https://github.com/sharetreats-team/chatbot-treats-webhook/wiki">문제 해결 3</a></li>
+      <li><a href="https://github.com/sharetreats-team/chatbot-treats-webhook/wiki/문제-해결-2">문제 해결 2</a></li>
+      <li><a href="https://github.com/sharetreats-team/chatbot-treats-webhook/wiki/문제-해결-3">문제 해결 3</a></li>
        </ul>
   </details>
