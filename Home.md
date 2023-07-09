@@ -1,1 +1,8 @@
-Welcome to the chatbot-treats-webhook wiki!
+
+## 👨‍💻 팀 멤버
+
+| [<img src="https://avatars.githubusercontent.com/u/61264510?v=4" width="130px;" alt=""/>](https://github.com/Damm06) | [<img src="https://avatars.githubusercontent.com/u/79829085?v=4" width="130px;" alt=""/>](https://github.com/Si-Hyeak-KANG) | [<img src="https://avatars.githubusercontent.com/u/104256143?v=4" width="130px">](https://github.com/Daeell) | [<img src="https://avatars.githubusercontent.com/u/82653075?v=4" width="130px" >](https://github.com/tlqkrus012345) |
+|:--------------------------------------------------------------------------------------------------------------------:|:---------------------------------------------------------------------------------------------------------------------------:|:------------------------------------------------------------------------------------------------------------:|:-------------------------------------------------------------------------------------------------------------------:|
+|                                         [🌟 채화담](https://github.com/Damm06)                                          |                                           [강시혁](https://github.com/Si-Hyeak-KANG)                                           |                                       [김다엘](https://github.com/Daeell)                                       |                                       [이규호](https://github.com/tlqkrus012345)                                       |
+
+<br>
