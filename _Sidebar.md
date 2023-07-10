@@ -51,16 +51,18 @@
 <h1> 📚 기술 이야기 </h1>
 <h3> 개발 일지 </h3>
        <ul>
-      <li><a href="https://github.com/sharetreats-team/chatbot-treats-webhook/wiki/문제-해결-1">개발 일지</a></li>
-      <li><a href="https://github.com/sharetreats-team/chatbot-treats-webhook/wiki/문제-해결-2">트러블 슈팅</a></li>
-      <li><a href="https://github.com/sharetreats-team/chatbot-treats-webhook/wiki/문제-해결-3">가이드</a></li>
+      <li><a href="https://github.com/sharetreats-team/chatbot-treats-webhook/wiki/문제-해결-1">기술 적용기 / OO 설정하기</a></li>
+      <li><a href="https://github.com/sharetreats-team/chatbot-treats-webhook/wiki/문제-해결-2">OO 성능 개선하기 / AWS OO / CI/CD</a></li>
+      <li><a href="https://github.com/sharetreats-team/chatbot-treats-webhook/wiki/문제-해결-3">OO 도입기 / OO를 사용하는 이유</a></li>
+      <li><a href="https://github.com/sharetreats-team/chatbot-treats-webhook/wiki/문제-해결-3">S3 파일 업로드 구조</a></li>
+      <li><a href="https://github.com/sharetreats-team/chatbot-treats-webhook/wiki/문제-해결-3">OO설정 / OO 테스트</a></li>
        </ul>
 
 <h3> 트러블 슈팅 </h3>
        <ul>
-      <li><a href="https://github.com/sharetreats-team/chatbot-treats-webhook/wiki/문제-해결-1">개발 일지</a></li>
-      <li><a href="https://github.com/sharetreats-team/chatbot-treats-webhook/wiki/문제-해결-2">트러블 슈팅</a></li>
-      <li><a href="https://github.com/sharetreats-team/chatbot-treats-webhook/wiki/문제-해결-3">가이드</a></li>
+      <li><a href="https://github.com/sharetreats-team/chatbot-treats-webhook/wiki/문제-해결-1">문제 해결 과정</a></li>
+      <li><a href="https://github.com/sharetreats-team/chatbot-treats-webhook/wiki/문제-해결-2">N + 1 문제 해결하기</a></li>
+      <li><a href="https://github.com/sharetreats-team/chatbot-treats-webhook/wiki/문제-해결-3">OO문제 트러블슈팅</a></li>
        </ul>
 
 <h3> 가이드 </h3>
