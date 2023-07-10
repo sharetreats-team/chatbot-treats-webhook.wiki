@@ -49,10 +49,23 @@
  </details>
 
 <h1> 📚 기술 이야기 </h1>
-<h4> 개발 일지 </h4>
+<h3> 개발 일지 </h3>
        <ul>
       <li><a href="https://github.com/sharetreats-team/chatbot-treats-webhook/wiki/문제-해결-1">개발 일지</a></li>
       <li><a href="https://github.com/sharetreats-team/chatbot-treats-webhook/wiki/문제-해결-2">트러블 슈팅</a></li>
       <li><a href="https://github.com/sharetreats-team/chatbot-treats-webhook/wiki/문제-해결-3">가이드</a></li>
        </ul>
+
+<h3> 트러블 슈팅 </h3>
+       <ul>
+      <li><a href="https://github.com/sharetreats-team/chatbot-treats-webhook/wiki/문제-해결-1">개발 일지</a></li>
+      <li><a href="https://github.com/sharetreats-team/chatbot-treats-webhook/wiki/문제-해결-2">트러블 슈팅</a></li>
+      <li><a href="https://github.com/sharetreats-team/chatbot-treats-webhook/wiki/문제-해결-3">가이드</a></li>
+       </ul>
+
+<h3> 가이드 </h3>
+       <ul>
+      <li><a href="https://github.com/sharetreats-team/chatbot-treats-webhook/wiki/문제-해결-1">챗봇 사용 가이드</a></li>
+       </ul>
+
   </details>
