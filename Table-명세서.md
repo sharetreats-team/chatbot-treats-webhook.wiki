@@ -1,6 +1,5 @@
 
 <ul>
-<li>
 <h3>회원 (Account)</h3>
 
 
@@ -8,8 +7,6 @@
 -- | -- | -- | --
 CHAT_BOT_TREATS | ACCOUNT | FO_USER | Viber 챗봇을 이용하는 사용자를 저장
 
-
-</li>
 </ul>
 
 
