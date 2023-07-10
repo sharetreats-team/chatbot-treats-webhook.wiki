@@ -1,1 +1,1 @@
-![USER-FLOW](https://github.com/sharetreats-team/chatbot-treats-webhook/assets/61264510/7c7bf265-6a95-49ae-933d-da387ad9685f)
+![USER-FLOW](https://github.com/sharetreats-team/chatbot-treats-webhook/assets/61264510/4a342608-a06b-4b08-8151-584ecd49d1ac)
