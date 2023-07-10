@@ -13,10 +13,6 @@ CHAT_BOT_TREATS | ACCOUNT | FO_USER | Viber 챗봇을 이용하는 사용자를 
 </ul>
 
 
----
-
-
-
 칼럼명 | 칼럼 ID | 데이터타입 | Not Null | PK | FK | 기본값 | 제약조건
 -- | -- | -- | -- | -- | -- | -- | --
 Viber 계정 id | id | VARCHAR | Y | Y |   |   | UNIQUE
