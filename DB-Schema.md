@@ -1,1 +1,1 @@
-.
+![chatbot-db-schema](https://github.com/sharetreats-team/chatbot-treats-webhook/assets/61264510/530c6299-2615-4443-a896-1b395819623e)
