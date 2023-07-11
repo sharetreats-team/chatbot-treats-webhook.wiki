@@ -16,6 +16,8 @@ avatar url | avatar | VARCHAR | Y |   |   |   |  
 포인트 | point | INT | Y |   |   |   |  
 생성 날짜 | created_at | DATETIME | Y |   |   |   | NOT EDIT
 
+<br>
+
 ---
 
 <h3>선물내역 (gift_history)</h3>
@@ -41,6 +43,8 @@ gift_history | FO_GIFT | 선물 정보를 저장
 구매자 id | sender_id | LONG | Y |   | Y |   | UNIQUE
 상품 id | product_id | LONG | Y |   | Y |   | AUTO INCREMENT
 
+<br>
+
 ---
 
 <h3>브랜드 (brand)</h3>
@@ -59,6 +63,8 @@ BRAND | FO_BRAND | 챗봇 내에서 사용자에게 보여줄 브랜드 정보�
 브랜드 로고 url | image | VARCHAR | Y |   |   |   |  
 브랜드 노출 여부 | status | VARCHAR | Y |   |   | ACTIVATE |  
 카테고리 | category_id | LONG | Y |   | Y |   |  
+
+<br>
 
 ---
 
@@ -83,6 +89,8 @@ product | FO_PRODUCT | 상품 정보를 저장
 할인 매장 url | discount_shop | VARCHAR(255) | Y |   |   |   |  
 브랜드 | brand | Brand | Y |   | Y |   | UNIQUE
 
+<br>
+
 ---
 
 <h3>할인코드 (discount_code)</h3>
@@ -100,6 +108,7 @@ discount_code | FO_DISCOUNT | 할인 코드 정보를 저장
 할인 정책 | discountcode_type | ENUM | Y |   |   |   |  
 할인 금액 | discountcode_price | INT | Y |   |   |   |  
 
+<br>
 
 ---
 
